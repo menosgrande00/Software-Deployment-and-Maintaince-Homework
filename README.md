@@ -33,7 +33,7 @@ Requirements: Docker Desktop, Git (and Python 3.11+ for the tests and the traffi
 
 ```bash
 https://github.com/menosgrande00/Software-Deployment-and-Maintaince-Homework.git
-cd esof401-notes-api
+cd Software-Deployment-and-Maintaince-Homework.git
 cp .env.example .env          # Windows: copy .env.example .env
 # open .env and write your student IDs and a Grafana password
 docker compose up -d --build
