@@ -7,7 +7,7 @@ services:
     ports:
       - "5000:5000"
     environment:
-      STUDENT_ID: ${STUDENT_ID:-20222022376}
+      STUDENT_ID: ${STUDENT_ID:-unknown}
       OTEL_ENABLED: "true"
       OTEL_EXPORTER_OTLP_ENDPOINT: http://jaeger:4318
     depends_on:
