@@ -32,7 +32,7 @@ flowchart LR
 Requirements: Docker Desktop, Git (and Python 3.11+ for the tests and the traffic script).
 
 ```bash
-git clone https://github.com/HanKara19/esof401-notes-api.git
+https://github.com/menosgrande00/Software-Deployment-and-Maintaince-Homework.git
 cd esof401-notes-api
 cp .env.example .env          # Windows: copy .env.example .env
 # open .env and write your student IDs and a Grafana password
