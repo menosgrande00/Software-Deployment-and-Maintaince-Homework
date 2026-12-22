@@ -32,10 +32,10 @@ flowchart LR
 Requirements: Docker Desktop, Git (and Python 3.11+ for the tests and the traffic script).
 
 ```bash
-https://github.com/menosgrande00/Software-Deployment-and-Maintaince-Homework.git
-cd esof401-notes-api
+git clone https://github.com/menosgrande00/Software-Deployment-and-Maintaince-Homework.git
+cd Software-Deployment-and-Maintaince-Homework
 cp .env.example .env          # Windows: copy .env.example .env
-# open .env and write your student IDs and a Grafana password
+# open .env and choose a Grafana password
 docker compose up -d --build
 ```
 
@@ -84,6 +84,6 @@ pytest -v
 ## Notes
 
 - Logs are written as JSON lines with the levels INFO, WARNING and ERROR.
-- Student IDs come from the `STUDENT_ID` variable in `.env`; they appear in every log line and on the Grafana dashboard.
-- Passwords and IDs are kept in `.env`, which is not committed. The pipeline uses GitHub's built-in `GITHUB_TOKEN`.
+- The student ID is set by Docker Compose and can be overridden with `STUDENT_ID` in `.env`; it appears in every log line and on the Grafana dashboard.
+- Passwords are kept in `.env`, which is not committed. The pipeline uses GitHub's built-in `GITHUB_TOKEN`.
 - Notes are stored in memory, so they are lost when the app restarts.
