@@ -1,0 +1,13 @@
+groups:
+  - name: notes-api
+    rules:
+      - alert: HighErrorRate
+        # More than 10% of requests return 5xx; very low traffic is ignored to avoid false alarms
+        expr: |
+          sum(rate(http_requests_total{status=~"5.."}[1m])) / sum(rate(http_requests_total[1m])) > 0.1
+          and sum(rate(http_requests_total[1m])) > 0.05
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: More than 10% of notes-api requests are failing
